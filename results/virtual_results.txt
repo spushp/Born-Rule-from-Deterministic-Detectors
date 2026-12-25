@@ -1,0 +1,11 @@
+DeltaS (Shannon) = 4.302733350245755  ln(w_spr^2/w_foc^2) = 4.605170185988092
+statistics only                                bias = -1.84e-07   sd = 4.62e-06   (reps=200)
+efficiency spread 3%, uncalibrated             bias = -9.17e-05   sd = 2.07e-03   (reps=200)
+efficiency spread 3%, uncalibrated, J=25       bias = -4.88e-05   sd = 4.96e-04   (reps=40)
+efficiency calibrated to 1e-3                  bias = -3.64e-06   sd = 7.26e-05   (reps=200)
+efficiency calibrated to 1e-3, J=25            bias = -1.47e-06   sd = 1.95e-05   (reps=40)
+dead time 50 ns, uncorrected                   bias = -2.39e-04   sd = 4.62e-06   (reps=200)
+dead time 50 ns, corrected (tau to 1%)         bias = -4.10e-07   sd = 5.04e-06   (reps=200)
+gated dark counts 1/s/pixel, subtracted        bias = -1.87e-07   sd = 4.68e-06   (reps=200)
+gated dark counts 1/s/pixel, not subtracted    bias = -5.59e-03   sd = 4.59e-06   (reps=200)
+all effects, corrected, J=25                   bias = -3.02e-06   sd = 1.34e-05   (reps=40)

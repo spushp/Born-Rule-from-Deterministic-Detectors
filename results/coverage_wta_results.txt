@@ -1,0 +1,7 @@
+simultaneous   local P_A = 0.4898 +- 0.0011   normalized P_A = 0.4903 +- 0.0011
+absent         local P_A = 0.8599 +- 0.0008   normalized P_A = 0.4912 +- 0.0011
+earlier        local P_A = 0.1209 +- 0.0007   normalized P_A = 0.4913 +- 0.0011
+later          local P_A = 0.8599 +- 0.0008   normalized P_A = 0.4912 +- 0.0011
+analytic local: simultaneous 0.4900 absent 0.8586 earlier 0.1214 later 0.8586
+winner-take-all: winner = argmax c(0)/theta in 1.000000 of runs; min final max-fraction 1.00000000
+  frequencies [0.5344 0.2649 0.1347 0.0659]  Born [0.5333 0.2667 0.1333 0.0667]

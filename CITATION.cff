@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper listed under preferred-citation."
+title: "Born's rule from deterministic detectors: simulation code and data"
+version: 1.0.0
+date-released: 2026-12-25
+license: MIT
+repository-code: "https://github.com/spushp/Born-Rule-from-Deterministic-Detectors"
+authors:
+  - family-names: Singh
+    given-names: Pushpendra
+    orcid: "https://orcid.org/0000-0001-5615-519X"
+    affiliation: "School of Engineering, Jawaharlal Nehru University, New Delhi 110067, India"
+    email: spushp@jnu.ac.in
+keywords:
+  - Born rule
+  - quantum measurement
+  - deterministic detectors
+  - refinement invariance
+  - mixing dynamics
+preferred-citation:
+  type: article
+  title: "Born's rule from deterministic detectors with a wave-function-independent probability measure: Five postulates and testable predictions"
+  authors:
+    - family-names: Singh
+      given-names: Pushpendra
+      orcid: "https://orcid.org/0000-0001-5615-519X"
+      affiliation: "School of Engineering, Jawaharlal Nehru University, New Delhi 110067, India"
+  year: 2026
+  status: in-preparation

@@ -1,0 +1,33 @@
+A0 no noise except detector deficits           P1=0.1985 P2=0.3017 P3=0.4997  (se 0.0008) | E[I(T*)]: 0.2000 0.3000 0.5000
+A1 + wave dephasing + random prep phases       P1=0.2002 P2=0.2992 P3=0.5006  (se 0.0008) | E[I(T*)]: 0.2000 0.3000 0.5000
+A2 + common env telegraph (s=0.8, nu=0.5)      P1=0.1999 P2=0.3004 P3=0.4997  (se 0.0008) | E[I(T*)]: 0.2000 0.3000 0.5000
+A3 + common env static (s=0.8)                 P1=0.1999 P2=0.3002 P3=0.4999  (se 0.0008) | E[I(T*)]: 0.2000 0.3000 0.5000
+B1 wave hopping noise (unitary)                P1=0.2342 P2=0.3082 P3=0.4576  (se 0.0008) | E[I(T*)]: 0.2344 0.3089 0.4567
+B2 hopping + common env telegraph              P1=0.2450 P2=0.3106 P3=0.4444  (se 0.0008) | E[I(T*)]: 0.2443 0.3111 0.4446
+C1 local env static (s=0.5)                    P1=0.2106 P2=0.3063 P3=0.4831  (se 0.0005)
+C2 local env telegraph s=0.5, nu=0.5 (k*tc=1)  P1=0.2045 P2=0.3021 P3=0.4934  (se 0.0005)
+C3 local env telegraph s=0.5, nu=5 (k*tc=0.1)  P1=0.2000 P2=0.3011 P3=0.4989  (se 0.0005)
+C4 local env static (s=0.25)                   P1=0.2022 P2=0.3025 P3=0.4953  (se 0.0005)
+D1 local static s=0.5, 2 ch x M=1              P1=0.3217 P2=0.6783  (se 0.0005)
+D2 local static s=0.5, 2 ch x M=4              P1=0.3055 P2=0.6945  (se 0.0005)
+D1 local static s=0.5, 2 ch x M=1              P1=0.3216 P2=0.6784  (se 0.0005)
+D2 local static s=0.5, 2 ch x M=4              P1=0.3051 P2=0.6949  (se 0.0005)
+D3 local static s=0.5, 2 ch x M=16             P1=0.3012 P2=0.6988  (se 0.0005)
+E1 background intensity b=0.05                 P1=0.2178 P2=0.3037 P3=0.4785  (se 0.0005)
+F1 collapse noise, uncompensated (g^2=0.3)     P1=0.2087 P2=0.3044 P3=0.4870  (se 0.0008) | E[I(T*)]: 0.2086 0.3045 0.4868
+F2 collapse noise, compensated (g^2=0.3)       P1=0.2004 P2=0.3006 P3=0.4991  (se 0.0008) | E[I(T*)]: 0.2000 0.2999 0.5001
+A0 no noise except detector deficits           P1=0.1993 P2=0.2998 P3=0.5009  (se 0.0005) | E[I(T*)]: 0.2000 0.3000 0.5000
+DONE
+G local s=0.5 kappa*tau_c=0.03                 P1=0.2005 P2=0.3001 P3=0.4995  (se 0.0005)
+G local s=0.5 kappa*tau_c=0.30                 P1=0.2008 P2=0.3021 P3=0.4971  (se 0.0005)
+G local s=0.5 kappa*tau_c=3.00                 P1=0.2073 P2=0.3040 P3=0.4888  (se 0.0005)
+G local s=0.5 kappa*tau_c=10.00                P1=0.2089 P2=0.3058 P3=0.4854  (se 0.0005)
+H local static s=0.5, 2 ch x M=2               P1=0.3112 P2=0.6888  (se 0.0005)
+H local static s=0.5, 2 ch x M=8               P1=0.3033 P2=0.6967  (se 0.0005)
+I collapse g^2=0.1 comp=0                      P1=0.2032 P2=0.3017 P3=0.4951  (se 0.0008) | E[I(T*)]: 0.2034 0.3020 0.4946
+I collapse g^2=0.1 comp=1                      P1=0.2005 P2=0.2997 P3=0.4998  (se 0.0008) | E[I(T*)]: 0.2000 0.3000 0.5000
+I collapse g^2=0.6 comp=0                      P1=0.2138 P2=0.3083 P3=0.4780  (se 0.0008) | E[I(T*)]: 0.2150 0.3074 0.4776
+I collapse g^2=0.6 comp=1                      P1=0.1995 P2=0.2998 P3=0.5007  (se 0.0008) | E[I(T*)]: 0.1993 0.2996 0.5011
+DONE
+J local s=0.5 kt=1 dt=0.005 seed101  P1=0.2043 P2=0.3034 P3=0.4923 (3e6 runs)
+J local s=0.5 kt=1 dt=0.0025 seed102 P1=0.2046 P2=0.3032 P3=0.4922 (3e6 runs)
