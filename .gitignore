@@ -1,0 +1,11 @@
+# build products and reruns
+bin/
+output/
+# Python
+__pycache__/
+*.pyc
+# editors and OS
+.DS_Store
+*.swp
+.vscode/
+.idea/
